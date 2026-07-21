@@ -1,0 +1,46 @@
+# dependencies
+node_modules/
+
+# build
+build/
+dist/
+
+# environment
+.env
+.env.local
+.env.production
+
+# logs
+logs/
+*.log
+
+# cache
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# npm
+npm-debug.log*
+
+# yarn
+yarn-error.log
+
+# coverage
+coverage/
+
+# uploads (optional)
+uploads/
+
+# temp
+temp/
+tmp/
+
+# generated files
+*.zip
+*.tar
